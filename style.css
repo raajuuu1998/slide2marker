@@ -178,6 +178,7 @@ nav a[aria-current=page]{opacity:1;background:rgba(255,255,255,.12);box-shadow:i
 .more:hover{text-decoration:underline}
 .more::after{content:"→"}
 /* home */
+.eyebrow{font:600 14px var(--bd);letter-spacing:.14em;text-transform:uppercase;color:#f3a6c0;margin:0 0 10px}
 .news-pill{display:inline-flex;align-items:center;gap:10px;margin-bottom:18px;padding:5px 14px 5px 5px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#f4f0ff;font-size:14.5px;text-decoration:none}
 .news-pill b{background:var(--acc);color:#fff;border-radius:999px;padding:2px 10px;font-size:13px}
 .news-pill:hover{background:rgba(255,255,255,.14)}
