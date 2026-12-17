@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>
+    Why Cross-Cancer Generalization Matters in Computational Pathology · Project MIRA
+  </title>
+
+  <meta
+    name="description"
+    content="Why cross-cancer generalization matters in computational pathology."
+  >
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: #ffffff;
+      color: #171717;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .wrap {
+      width: min(860px, calc(100% - 36px));
+      margin: 0 auto;
+    }
+
+    /* TOP */
+    .top {
+      padding: 28px 0 20px;
+      border-bottom: 1px solid #e0e0e0;
+    }
+
+    .back {
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .back:hover {
+      text-decoration: underline;
+    }
+
+    /* ARTICLE HEADER */
+    .article-header {
+      padding: 58px 0 34px;
+    }
+
+    .kicker {
+      margin-bottom: 12px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0 0 18px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.25rem, 5.5vw, 4.35rem);
+      line-height: 1.05;
+      letter-spacing: -0.035em;
+    }
+
+    .lead {
+      margin: 0;
+      max-width: 780px;
+      color: #4a4a4a;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.2rem;
+      line-height: 1.6;
+    }
+
+    /* ARTICLE */
+    article {
+      padding: 10px 0 70px;
+      border-top: 1px solid #e0e0e0;
+    }
+
+    article h2 {
+      margin: 42px 0 14px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.65rem;
+      line-height: 1.25;
+    }
+
+    article p {
+      margin: 0 0 20px;
+      font-size: 1rem;
+      color: #2d2d2d;
+    }
+
+    .note {
+      margin: 36px 0 0;
+      padding: 18px 0;
+      border-top: 1px solid #dddddd;
+      border-bottom: 1px solid #dddddd;
+      color: #555555;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      border-top: 1px solid #e0e0e0;
+      padding: 22px 0 34px;
+      color: #666666;
+      font-size: 0.82rem;
+    }
+
+    @media (max-width: 600px) {
+      .article-header {
+        padding-top: 40px;
+      }
+
+      h1 {
+        font-size: 2.35rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="back" href="../index.html#blog">
+        ← Project MIRA Blog
+      </a>
+    </div>
+  </header>
+
+
+  <main class="wrap">
+
+    <section class="article-header">
+
+      <div class="kicker">
+        Project MIRA Blog
+      </div>
+
+      <h1>
+        Why Cross-Cancer Generalization Matters in Computational Pathology
+      </h1>
+
+      <p class="lead">
+        Strong performance within one cancer type does not necessarily mean
+        that a pathology model has learned biology that will remain useful
+        when tissue context, patient population, or acquisition conditions change.
+      </p>
+
+    </section>
+
+
+    <article>
+
+      <h2>
+        From within-cohort performance to genuine biological transfer
+      </h2>
+
+      <p>
+        Many computational pathology models are developed and evaluated within
+        a single cancer cohort. This is an important first step, but it leaves
+        a fundamental question unresolved: what exactly has the model learned?
+        High internal performance can arise from genuinely disease-relevant
+        morphology, but it can also reflect patterns that are specific to the
+        source organ, institution, staining workflow, scanner, or patient
+        population. When the same model is evaluated in a different cancer,
+        these dependencies are exposed. Cross-cancer evaluation therefore
+        provides a more demanding test of whether a learned representation
+        captures biological information that remains useful beyond the
+        environment in which it was developed.
+      </p>
+
+      <p>
+        This challenge extends beyond the technical domain shifts usually
+        considered in cross-site validation. Moving between cancer types also
+        introduces substantial biological variation: tissue architecture,
+        cellular composition, stromal organization, immune infiltration, and
+        tumor morphology can differ markedly across organs. A transferable
+        representation should therefore neither ignore tissue context nor
+        depend entirely on organ-specific appearance. The more interesting
+        objective is to preserve disease-relevant signals that recur across
+        distinct histological environments while allowing genuine
+        cancer-specific biology to remain represented.
+      </p>
+
+
+      <h2>
+        Biomarkers as a test of transferable pathology representations
+      </h2>
+
+      <p>
+        Molecular biomarkers offer a particularly useful setting for studying
+        this problem. Biomarkers such as microsatellite instability and tumor
+        mutational burden arise from different molecular processes and may
+        present differently across cancer types, yet both can be associated
+        with recurring features of the tumor microenvironment, including
+        immune activity and patterns of tumor–host interaction. This raises
+        an important scientific question: can a pathology model identify
+        biological structure that remains predictive when the target cancer
+        has never been used during model development? Answering this requires
+        strict separation between source and target cancers so that performance
+        in the target cohort reflects transfer rather than adaptation.
+      </p>
+
+      <p>
+        Evaluating such transfer requires more than a single external score.
+        Multiple target cancers, independent cohorts, confidence intervals,
+        reciprocal transfer experiments, calibration analysis, and component
+        ablations can help determine whether an apparent improvement represents
+        a robust transferable signal or a favorable source–target pairing.
+        Negative transfer is equally informative: if knowledge learned from
+        one cancer improves prediction in one target but harms another, the
+        asymmetry may reveal meaningful biological differences between those
+        diseases. The aim of cross-cancer generalization is therefore not to
+        make every cancer look the same, but to understand which
+        histopathological signals remain accessible and clinically relevant
+        despite substantial changes in tissue context.
+      </p>
+
+    </article>
+
+  </main>
+
+
+  <footer>
+    <div class="wrap">
+      © 2026 Project TARAA
+
+    </div>
+  </footer>
+
+</body>
+</html>
