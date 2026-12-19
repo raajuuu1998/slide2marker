@@ -344,3 +344,4 @@ figcaption{margin-top:14px;display:flex;justify-content:space-between;gap:16px;f
   .ft2r{flex-direction:column;gap:10px}
 }
 .pt:has(.tally) .display{grid-column:1/9}
+@media (max-width:760px){.pt .tally{grid-row:auto}.aidx .h3{margin-top:4px}}
