@@ -69,8 +69,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc2);outline-offse
 /* hero */
 .hero{position:relative;padding-top:clamp(120px,14vw,180px);padding-bottom:40px;overflow:hidden}
 .hero::before,.phero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 85%);mask-image:linear-gradient(180deg,#000 0%,transparent 85%);pointer-events:none}
-.hgrid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(40px,5vw,80px);align-items:center}
-.hero h1{max-width:12ch}
+.hgrid{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(40px,5vw,80px);align-items:center}
+.hero h1{font-size:clamp(42px,5.2vw,76px);max-width:13ch}
 .hero .lede{max-width:34em;margin:28px 0 0}
 .viewer{position:relative;padding-bottom:56px}
 .vmain{margin:0;position:relative;background:var(--slide);border-radius:18px;padding:clamp(10px,1.5vw,18px);box-shadow:0 50px 100px -30px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.06)}
