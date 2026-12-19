@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612191152">
+<link rel="stylesheet" href="style.css?v=202612191156">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230a0b0f'/%3E%3Ccircle cx='9' cy='10' r='3.6' fill='%23f2a7c0'/%3E%3Ccircle cx='15.8' cy='15' r='2.6' fill='%23e0457b'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -24,25 +24,15 @@
 </header>
 <main>
 <section class="hero dark">
-  <div class="wrap hgrid">
+  <div class="wrap hgrid solo">
     <div class="htext rv">
       <p class="over">Computational pathology research</p>
       <h1>Molecular biomarkers, read from routine histology.</h1>
       <p class="lede">Slide2Marker develops methods that infer biomarker status, such as microsatellite instability, tumour mutational burden and driver mutations, directly from H&amp;E whole-slide images, and that hold up on new cancers, hospitals and scanners.</p>
       <p class="acts"><a class="btn white" href="research.html">Explore the research <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn ghost" href="publications.html">Publications</a></p>
     </div>
-    <div class="viewer rv">
-      <figure class="vmain">
-        <span class="vtag mono">GD-MIL attention · prostate whole-slide image</span>
-        <img src="img/hero-wsi.jpg" alt="Prostate whole-slide image with model attention concentrated on a tumour region" width="1400" height="808">
-      </figure>
-      <figure class="vtile">
-        <img src="img/he-tile.jpg" alt="High-magnification H&amp;E tile showing dense nuclei" width="450" height="450">
-        <figcaption class="mono">H&amp;E tile · DeepNucleiNet study</figcaption>
-      </figure>
-    </div>
   </div>
-  <div class="wrap hfoot rv"><span class="mono">Figures from MICCAI 2026 COMPAYL and BrainWorks papers</span><a href="#statement" class="scroll mono">Scroll <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  <div class="wrap hfoot rv"><span class="mono">Computational pathology · H&amp;E to biomarker</span><a href="#statement" class="scroll mono">Scroll <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
 </section>
 
 <section class="sec statement" id="statement">
@@ -62,13 +52,9 @@
   </div>
 </section>
 
-<section class="strip" aria-label="H&amp;E tiles">
-  <img src="img/he-strip.jpg" alt="Three H&amp;E tiles: loose stroma, an endothelial edge and densely cellular tumour" width="1350" height="450">
-  <p class="mono">Routine H&amp;E tiles from the DeepNucleiNet study: the raw material every model here starts from.</p>
-</section>
 
 <section class="sec dark" id="method">
-  <div class="wrap mgrid">
+  <div class="wrap mgrid solo">
     <div class="rv">
       <p class="over">Method</p>
       <h2>From whole-slide image to biomarker call</h2>
@@ -80,14 +66,13 @@
         <li><b>Stress-test</b><span>Results are reported on held-out cancers, sites and scanners.</span></li>
       </ol>
     </div>
-    <figure class="frame white rv"><img src="img/cit-pipeline.jpg" alt="Pipeline diagram: tiles, UNI2 encoder, conserved immune topology features, attention MIL, MSI-H or MSS" loading="lazy"><figcaption class="mono">Pipeline from the ECCV 2026 MedFMB paper</figcaption></figure>
   </div>
 </section>
 
 <section class="sec" id="work">
   <div class="wrap">
     <div class="shead row rv"><div><p class="over">Selected work</p><h2>Recent papers</h2></div><a class="lnk" href="publications.html">All publications <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-    <div class="pcards"><article class="pcard rv"><a class="pimg" href="publications.html"><img src="img/cit-pipeline.jpg" alt=""></a><div class="pbody"><p class="mono">ECCV 2026 · MedFMB</p><h3>Conserved Immune Topology Improves Pathology Foundation Model Generalization for Cross-Cancer MSI-H Prediction</h3><p class="links"><a href="https://arxiv.org/abs/2609.05182">Paper</a><a href="https://github.com/raajuuu1998/cit_msih">Code</a><a href="posters/ECCV2026_MEDFMB.pdf">Poster</a></p></div></article><article class="pcard rv"><a class="pimg" href="publications.html"><img src="img/gdmil-heatmaps.jpg" alt=""></a><div class="pbody"><p class="mono">MICCAI 2026 · COMPAYL</p><h3>What Do Pathology Foundation Models Learn Beyond Gleason Grade in Prostate Cancer?</h3><p class="links"><a href="https://papers.miccai.org/miccai-2026-sat/paper/COMPAYL_032.pdf">Paper</a><a href="https://github.com/raajuuu1998/gd_mil">Code</a><a href="posters/MICCAI2026_COMPAYL.pdf">Poster</a></p></div></article><article class="pcard rv"><a class="pimg" href="publications.html"><img src="img/deepnucleinet-tiles.jpg" alt=""></a><div class="pbody"><p class="mono">MICCAI 2026 · BrainWorks</p><h3>DeepNucleiNet: Encoding Spatial Nuclear Patterns for Data-Efficient Necrosis Detection in Computational Neuropathology</h3><p class="links"><a href="https://papers.miccai.org/miccai-2026-sat/paper/BrainWorks_033.pdf">Paper</a><a href="https://github.com/raajuuu1998/DeepNucleiNet">Code</a><a href="posters/MICCAI2026_BrainWorks.pdf">Poster</a></p></div></article></div>
+    <div class="pcards"><article class="pcard rv"><div class="pbody"><p class="mono">ECCV 2026 · MedFMB</p><h3>Conserved Immune Topology Improves Pathology Foundation Model Generalization for Cross-Cancer MSI-H Prediction</h3><p class="links"><a href="https://arxiv.org/abs/2609.05182">Paper</a><a href="https://github.com/raajuuu1998/cit_msih">Code</a><a href="posters/ECCV2026_MEDFMB.pdf">Poster</a></p></div></article><article class="pcard rv"><div class="pbody"><p class="mono">MICCAI 2026 · COMPAYL</p><h3>What Do Pathology Foundation Models Learn Beyond Gleason Grade in Prostate Cancer?</h3><p class="links"><a href="https://papers.miccai.org/miccai-2026-sat/paper/COMPAYL_032.pdf">Paper</a><a href="https://github.com/raajuuu1998/gd_mil">Code</a><a href="posters/MICCAI2026_COMPAYL.pdf">Poster</a></p></div></article><article class="pcard rv"><div class="pbody"><p class="mono">MICCAI 2026 · BrainWorks</p><h3>DeepNucleiNet: Encoding Spatial Nuclear Patterns for Data-Efficient Necrosis Detection in Computational Neuropathology</h3><p class="links"><a href="https://papers.miccai.org/miccai-2026-sat/paper/BrainWorks_033.pdf">Paper</a><a href="https://github.com/raajuuu1998/DeepNucleiNet">Code</a><a href="posters/MICCAI2026_BrainWorks.pdf">Poster</a></p></div></article></div>
   </div>
 </section>
 

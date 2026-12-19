@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612191152">
+<link rel="stylesheet" href="style.css?v=202612191156">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230a0b0f'/%3E%3Ccircle cx='9' cy='10' r='3.6' fill='%23f2a7c0'/%3E%3Ccircle cx='15.8' cy='15' r='2.6' fill='%23e0457b'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -26,21 +26,17 @@
 <section class="phero dark">
   <div class="wrap pgrid">
     <div class="rv"><p class="over">Research</p><h1>What a routine slide can tell us</h1><p class="plead">Slide2Marker studies how much molecular information can be recovered from H&amp;E whole-slide images, and under what conditions those predictions can be trusted.</p></div>
-    <figure class="paside rv"><img src="img/he-tile.jpg" alt="" width="450" height="450"></figure>
+    
   </div>
 </section>
-<section class="sec"><div class="wrap features"><article class="feature">
+<section class="sec"><div class="wrap features"><article class="feature solo">
   <div class="ftext rv"><h2>Biomarker prediction from H&amp;E</h2><p>Inferring microsatellite instability, tumour mutational burden, homologous recombination deficiency and driver mutations directly from whole-slide images, as a pre-screen that can prioritise confirmatory molecular testing.</p><p class="mono tags">MSI · TMB · HRD · BRAF · KRAS · EGFR · TP53</p></div>
-  <figure class="frame white rv"><img src="img/cit-pipeline.jpg" alt="" loading="lazy"><figcaption class="mono">Conserved immune topology features combined with foundation-model embeddings for cross-cancer MSI-H prediction. ECCV 2026 MedFMB.</figcaption></figure>
-</article><article class="feature flip">
+</article><article class="feature solo flip">
   <div class="ftext rv"><h2>Pathology foundation models</h2><p>Benchmarking and adapting self-supervised tissue encoders, and measuring what their representations encode beyond the obvious, such as histological grade, and where they fail to transfer.</p><p class="mono tags">Benchmarks · Representation analysis · Small cohorts</p></div>
-  <figure class="frame rv"><img src="img/gdmil-heatmaps.jpg" alt="" loading="lazy"><figcaption class="mono">Attention on the same prostate slide from ABMIL (left) and grade-debiased GD-MIL (right). MICCAI 2026 COMPAYL.</figcaption></figure>
-</article><article class="feature">
+</article><article class="feature solo">
   <div class="ftext rv"><h2>Weakly supervised learning</h2><p>Multiple instance learning from slide-level labels, including interaction-aware aggregators for rare joint phenotypes and gradient-reversal training that separates the target signal from confounders.</p><p class="mono tags">Attention MIL · Gradient reversal · Rare phenotypes</p></div>
-  <figure class="frame white rv"><img src="img/gdmil-pipeline.jpg" alt="" loading="lazy"><figcaption class="mono">GD-MIL: foundation-model encoder, gated attention MIL and a grade adversary, fused with clinical variables for risk prediction.</figcaption></figure>
-</article><article class="feature flip">
+</article><article class="feature solo flip">
   <div class="ftext rv"><h2>Spatial tissue phenotypes</h2><p>Explicit, interpretable descriptors of tissue organisation, including tertiary lymphoid structures, peritumoral immune reaction, lymphocyte density and nuclear morphology, used alongside learned features.</p><p class="mono tags">Immune topology · Nuclear patterns · Interpretability</p></div>
-  <figure class="frame white rv"><img src="img/deepnucleinet-tiles.jpg" alt="" loading="lazy"><figcaption class="mono">True positive, true negative and false positive tiles with their nuclear masks. MICCAI 2026 BrainWorks.</figcaption></figure>
 </article></div></section>
 <section class="sec dark">
   <div class="wrap gen rv"><p class="over">Across every area</p><h2>Generalisation and calibration</h2><p class="lede">Every model is judged on data it has not seen: leave-one-organ-out and zero-shot cross-cancer evaluation, cross-site testing and calibrated uncertainty, so that a prediction carries a usable measure of confidence.</p><p class="mono tags">Cross-cancer · Cross-site · Calibration</p></div>
