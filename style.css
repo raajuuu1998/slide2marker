@@ -156,7 +156,9 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--e);outline-offset:3px
 @media(max-width:480px){.shared{grid-template-columns:minmax(0,1fr)}}
 
 /* research page */
-.themes{display:grid;gap:18px}
+.themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.themes .theme:first-child{grid-column:1/-1;background:var(--ep);border-color:transparent}
+@media(max-width:860px){.themes{grid-template-columns:minmax(0,1fr)}}
 .theme{display:grid;grid-template-columns:64px minmax(0,1fr);gap:24px;padding:30px;border:1px solid var(--line);border-radius:24px;background:var(--card)}
 .theme svg{width:64px;height:64px}
 .theme h3{font-size:clamp(24px,2.4vw,30px)}
