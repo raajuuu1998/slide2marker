@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Serif:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612191131">
+<link rel="stylesheet" href="style.css?v=202612191133">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect width='22' height='22' rx='5' fill='%2314161c'/%3E%3Ccircle cx='8' cy='9' r='3.2' fill='%23e8b4c6'/%3E%3Ccircle cx='14.5' cy='13.5' r='2.4' fill='%23b4185a'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -20,16 +20,18 @@
 </header>
 <main>
 <section class="hero">
-  <div class="wrap hgrid">
-    <div class="htext">
-      <p class="label">Computational pathology research</p>
+  <div class="wrap">
+    <p class="label">Computational pathology research</p>
+    <div class="hgrid">
       <h1>Predicting molecular biomarkers from routine H&amp;E slides</h1>
-      <p class="lede">Slide2Marker develops methods that infer biomarker status, such as microsatellite instability, tumour mutational burden and driver mutations, directly from whole-slide images. The focus is on models that generalise across cancer types, hospitals and scanners, and that report how confident they are.</p>
-      <p class="acts"><a class="btn" href="research.html">Research areas</a><a class="txt" href="publications.html">Publications</a></p>
+      <div>
+        <p class="lede">Slide2Marker develops methods that infer biomarker status, such as microsatellite instability, tumour mutational burden and driver mutations, directly from whole-slide images. The focus is on models that generalise across cancer types, hospitals and scanners, and that report how confident they are.</p>
+        <p class="acts"><a class="btn" href="research.html">Research areas</a><a class="txt" href="publications.html">Publications</a></p>
+      </div>
     </div>
     <figure class="slide">
       <img src="img/hero-wsi.jpg" alt="Prostate whole-slide image with a model attention heatmap over a tumour region" width="1400" height="808">
-      <figcaption>Attention from GD-MIL on a prostate whole-slide image. From the MICCAI 2026 COMPAYL paper.</figcaption>
+      <figcaption>Attention from GD-MIL on a prostate whole-slide image, highlighting the tumour region that drives the prediction. From the MICCAI 2026 COMPAYL paper.</figcaption>
     </figure>
   </div>
 </section>
