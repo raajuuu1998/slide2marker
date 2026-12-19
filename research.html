@@ -1,52 +1,48 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Research · Slide2Marker</title><meta name="description" content="Research areas and programmes at Slide2Marker: computational pathology, precision oncology and AI drug discovery.">
-<meta property="og:title" content="Research · Slide2Marker"><meta property="og:description" content="Research areas and programmes at Slide2Marker: computational pathology, precision oncology and AI drug discovery."><meta name="theme-color" content="#0d0b1f">
+<meta property="og:title" content="Research · Slide2Marker"><meta property="og:description" content="Research areas and programmes at Slide2Marker: computational pathology, precision oncology and AI drug discovery."><meta name="theme-color" content="#F5F3EE">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1797689283">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' aria-hidden='true'><circle cx='16' cy='16' r='15' fill='%230d0b1f'/><g fill='%23fff'><circle cx='10' cy='12' r='1.7'/><circle cx='15' cy='9.5' r='1.4'/><circle cx='11.5' cy='17.5' r='1.4'/><circle cx='16' cy='14.5' r='1.7'/></g><circle cx='21' cy='20' r='4' fill='%23ff7aa8'/></svg>">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1797690376">
 </head><body>
-<header class="hd" id="hd"><div class="bar">
-  <a class="logo" href="index.html" aria-label="Slide2Marker home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0d0b1f"/><g fill="#fff"><circle cx="10" cy="12" r="1.7"/><circle cx="15" cy="9.5" r="1.4"/><circle cx="11.5" cy="17.5" r="1.4"/><circle cx="16" cy="14.5" r="1.7"/></g><circle cx="21" cy="20" r="4" fill="#ff7aa8"/></svg><span>Slide2Marker</span></a>
-  <nav class="nav" id="nav" aria-label="Main"><a href="research.html" aria-current=page>Research</a><a href="publications.html">Publications</a><a href="models.html">Models</a><a href="news.html">News</a><a href="lab.html">Lab</a><a class="navcta" href="lab.html#contact">Contact</a></nav>
-  <a class="hbtn" href="lab.html#contact">Contact</a>
-  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
-</div></header>
-<main><section class="pt"><div class="ptp has"><div class="ptt rv"><p class="eb">Research</p><h1>Three areas, one question: what can tissue tell us?</h1><p class="lead">Our work moves from the slide to the molecule to the treatment. Each area feeds the next, and every model is tested on data it has not seen.</p></div><div class="phv"><canvas class="cloud" data-shape="0" data-n="1400" data-seed="3" aria-hidden="true"></canvas></div></div></section>
-<section class="sec"><div class="w"><div class="areas"><article class="area rv"><div class="av"><canvas class="cloud" data-shape="0" data-n="1400" data-seed="5" aria-hidden="true"></canvas></div>
-<div class="ab"><p class="eb">Reading disease from tissue</p><h3>Computational pathology</h3><p>Foundation models and weakly supervised learning on gigapixel whole-slide images. We study what pathology models learn, where they fail, and how to make them hold up across cancers, hospitals and scanners.</p><ul><li>Pathology foundation models</li><li>Multiple instance learning</li><li>Cross-cancer generalisation</li><li>Interpretable tissue descriptors</li></ul></div></article><article class="area rv"><div class="av"><canvas class="cloud" data-shape="1" data-n="1400" data-seed="6" aria-hidden="true"></canvas></div>
-<div class="ab"><p class="eb">From morphology to molecular state</p><h3>Precision oncology</h3><p>Predicting biomarkers such as MSI, TMB, HRD and driver mutations from routine H&amp;E slides, and linking tissue to prognosis with calibrated, reviewable evidence that clinicians can trust.</p><ul><li>H&amp;E-to-biomarker prediction</li><li>Rare joint molecular phenotypes</li><li>Survival and prognostic modelling</li><li>Calibration and abstention</li></ul></div></article><article class="area rv"><div class="av"><canvas class="cloud" data-shape="2" data-n="1400" data-seed="7" aria-hidden="true"></canvas></div>
-<div class="ab"><p class="eb">From patients to treatments</p><h3>AI drug discovery</h3><p>An emerging programme that connects tissue phenotypes and molecular profiles to therapeutic response, using representation learning and AI agents to help generate and prioritise treatment hypotheses.</p><ul><li>Response-linked tissue phenotypes</li><li>Multimodal patient representations</li><li>Target and hypothesis prioritisation</li><li>Agentic research tools</li></ul></div></article></div></div></section>
-<section class="sec t0" id="programmes"><div class="w">
-  <div class="sh rv"><p class="eb">Programmes</p><h2>Current and planned work</h2></div>
-  <div class="progs"><article class="prog rv"><span class="chip live">Ongoing</span><h3>Project TARAA</h3><p>Tissue-Aware Representation Adaptation Across Cancers. Learning biologically grounded tissue representations that carry biomarker signal from one cancer type to another without target-cancer labels.</p><p class="q">What makes a tissue representation transfer across organs?</p></article><article class="prog rv"><span class="chip live">Ongoing</span><h3>Rare joint molecular phenotypes</h3><p>Predicting combinations of molecular states that are individually common but jointly rare, in colorectal cancer and lung adenocarcinoma, with interaction-aware MIL.</p><p class="q">Can a model learn a phenotype that only a small fraction of patients carry?</p></article><article class="prog rv"><span class="chip">Planned</span><h3>Calibrated biomarker calls</h3><p>Turning slide-level scores into calibrated evidence, with explicit abstention when the slide does not support a confident call and molecular testing should be ordered.</p><p class="q">When is an H&amp;E-based biomarker call safe to act on?</p></article><article class="prog rv"><span class="chip">Planned</span><h3>Open foundation-model benchmark</h3><p>A reproducible comparison of public pathology foundation models on biomarker endpoints across sites, scanners and cancer types, with shared splits.</p><p class="q">Which encoders hold up outside their training distribution, and why?</p></article></div>
+<header class="hd"><div class="w">
+  <a class="wm" href="index.html">Slide2Marker</a>
+  <nav class="nav" aria-label="Main"><a href="research.html" aria-current=page>Research</a><a href="publications.html">Publications</a><a href="models.html">Models</a><a href="news.html">News</a><a href="lab.html">Lab</a></nav>
+  <a class="cta" href="lab.html#contact">Contact</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+</div><nav class="mnav" aria-label="Mobile"><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="models.html">Models</a><a href="news.html">News</a><a href="lab.html">Lab</a><a class="btn" href="lab.html#contact">Contact</a></nav></header>
+<main>
+<section class="pt"><div class="w grid"><p class="label">Research</p><h1 class="display">Three areas, one question: what can tissue tell us?</h1><p class="lead">Our work moves from the slide to the molecule to the treatment. Each area feeds the next, and every model is tested on data it has not seen.</p></div></section>
+<section class="sec"><div class="w"><div class="rows"><div class="row grid" id="a01"><p class="n label">01 · Reading disease from tissue</p>
+  <div class="c"><h3 class="h3">Computational pathology</h3><p class="body">Foundation models and weakly supervised learning on gigapixel whole-slide images. We study what pathology models learn, where they fail, and how to make them hold up across cancers, hospitals and scanners.</p></div>
+  <div class="s"><ul class="flist"><li>Pathology foundation models</li><li>Multiple instance learning</li><li>Cross-cancer generalisation</li><li>Interpretable tissue descriptors</li></ul></div></div><div class="row grid" id="a02"><p class="n label">02 · From morphology to molecular state</p>
+  <div class="c"><h3 class="h3">Precision oncology</h3><p class="body">Predicting biomarkers such as MSI, TMB, HRD and driver mutations from routine H&amp;E slides, and linking tissue to prognosis with calibrated evidence that clinicians can review.</p></div>
+  <div class="s"><ul class="flist"><li>H&amp;E-to-biomarker prediction</li><li>Rare joint molecular phenotypes</li><li>Survival and prognostic modelling</li><li>Calibration and abstention</li></ul></div></div><div class="row grid" id="a03"><p class="n label">03 · From patients to treatments</p>
+  <div class="c"><h3 class="h3">AI drug discovery</h3><p class="body">An emerging programme that connects tissue phenotypes and molecular profiles to therapeutic response, using representation learning and AI agents to help generate and rank treatment hypotheses.</p></div>
+  <div class="s"><ul class="flist"><li>Response-linked tissue phenotypes</li><li>Multimodal patient representations</li><li>Target and hypothesis ranking</li><li>Agentic research tools</li></ul></div></div></div></div></section>
+<section class="sec tight" id="programmes"><div class="w"><div class="sh grid"><p class="label ink">Programmes</p><div class="hx"><h2>Current and planned work</h2></div></div><div class="rows"><div class="row grid"><p class="n"><span class="status"><i></i>Ongoing</span></p>
+  <div class="c"><h3 class="h3">Project TARAA</h3><p class="body">Tissue-Aware Representation Adaptation Across Cancers. Learning biologically grounded tissue representations that carry biomarker signal from one cancer type to another without target-cancer labels.</p></div>
+  <div class="s"><p class="label" style="margin-bottom:8px">Question</p><p class="serif-i" style="font-size:19px;line-height:1.4">What makes a tissue representation transfer across organs?</p></div></div><div class="row grid"><p class="n"><span class="status"><i></i>Ongoing</span></p>
+  <div class="c"><h3 class="h3">Rare joint molecular phenotypes</h3><p class="body">Predicting combinations of molecular states that are individually common but jointly rare, in colorectal cancer and lung adenocarcinoma, with interaction-aware MIL.</p></div>
+  <div class="s"><p class="label" style="margin-bottom:8px">Question</p><p class="serif-i" style="font-size:19px;line-height:1.4">Can a model learn a phenotype that only a small fraction of patients carry?</p></div></div><div class="row grid"><p class="n"><span class="status plan"><i></i>Planned</span></p>
+  <div class="c"><h3 class="h3">Calibrated biomarker calls</h3><p class="body">Turning slide-level scores into calibrated evidence, with explicit abstention when the slide does not support a confident call and molecular testing should be ordered.</p></div>
+  <div class="s"><p class="label" style="margin-bottom:8px">Question</p><p class="serif-i" style="font-size:19px;line-height:1.4">When is an H&amp;E-based biomarker call safe to act on?</p></div></div><div class="row grid"><p class="n"><span class="status plan"><i></i>Planned</span></p>
+  <div class="c"><h3 class="h3">Open foundation-model benchmark</h3><p class="body">A reproducible comparison of public pathology foundation models on biomarker endpoints across sites, scanners and cancer types, with shared splits.</p></div>
+  <div class="s"><p class="label" style="margin-bottom:8px">Question</p><p class="serif-i" style="font-size:19px;line-height:1.4">Which encoders hold up outside their training distribution, and why?</p></div></div></div></div></section>
+<section class="sec tight"><div class="w"><div class="sh grid"><p class="label ink">How we work</p><div class="hx"><h2>Principles</h2></div></div>
+  <div class="princ grid"><div><span class="label">01</span><h3 class="h3">Out of distribution, always</h3><p class="small">Models are judged on cancers, sites and scanners they did not see in training.</p></div><div><span class="label">02</span><h3 class="h3">Evidence you can check</h3><p class="small">Predictions come with the tissue regions and descriptors behind them, not a score alone.</p></div><div><span class="label">03</span><h3 class="h3">Calibrated, with abstention</h3><p class="small">A model should say when a slide does not support a confident answer.</p></div><div><span class="label">04</span><h3 class="h3">Open by default</h3><p class="small">Every paper comes with its code.</p></div></div></div></section>
+<section class="w"><div class="close grid">
+  <h2 class="display">Let&rsquo;s work on this together.</h2>
+  <div class="side"><p class="body">Research collaborations, data partnerships with pathology departments, invitations to speak, or questions about our code.</p><a class="mail" href="mailto:raajuuu1998@gmail.com">raajuuu1998@gmail.com</a></div>
 </div></section>
-<section class="sec"><div class="w pr">
-  <div class="sh rv"><p class="eb">How we work</p><h2>Principles</h2></div>
-  <div class="prs">
-    <div class="rv"><h3>Out of distribution, always</h3><p>Models are judged on cancers, sites and scanners they did not see during training.</p></div>
-    <div class="rv"><h3>Evidence you can check</h3><p>Predictions come with the tissue regions and descriptors behind them, not a score alone.</p></div>
-    <div class="rv"><h3>Calibrated, with abstention</h3><p>A model should say when a slide does not support a confident answer.</p></div>
-    <div class="rv"><h3>Open by default</h3><p>Papers come with code, and models will come with weights.</p></div>
-  </div>
-</div></section></main>
-<footer class="ft"><div class="w">
-  <div class="fgrid">
-    <div class="fb"><a class="logo" href="index.html"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0d0b1f"/><g fill="#fff"><circle cx="10" cy="12" r="1.7"/><circle cx="15" cy="9.5" r="1.4"/><circle cx="11.5" cy="17.5" r="1.4"/><circle cx="16" cy="14.5" r="1.7"/></g><circle cx="21" cy="20" r="4" fill="#ff7aa8"/></svg><span>Slide2Marker</span></a><p>An independent AI research lab for computational pathology, precision oncology and drug discovery.</p></div>
-    <div><h2>Research</h2><a href="research.html">Areas</a><a href="publications.html">Publications</a><a href="models.html">Models</a><a href="models.html#software">Software</a></div>
-    <div><h2>Lab</h2><a href="lab.html">About</a><a href="news.html">News and talks</a><a href="blog/why-cross-cancer-generalization-matters.html">Writing</a><a href="lab.html#contact">Contact</a></div>
-    <div><h2>Elsewhere</h2><a href="https://github.com/raajuuu1998">GitHub</a><a href="mailto:raajuuu1998@gmail.com">Email</a></div>
-  </div>
-  <div class="fword" aria-hidden="true">Slide2Marker</div>
-  <div class="fbot"><span>&copy; 2026 Slide2Marker</span><span>Open research. Code released with every paper.</span></div>
+</main>
+<footer class="ft"><div class="w grid">
+  <div class="about"><a class="wm" href="index.html">Slide2Marker</a><p>An independent AI research lab for computational pathology, precision oncology and drug discovery.</p></div>
+  <div class="col"><p class="label">Research</p><a href="research.html">Areas</a><a href="publications.html">Publications</a><a href="models.html">Models</a><a href="models.html#software">Software</a></div>
+  <div class="col"><p class="label">Lab</p><a href="lab.html">About</a><a href="news.html">News and talks</a><a href="blog/why-cross-cancer-generalization-matters.html">Writing</a><a href="lab.html#contact">Contact</a></div>
+  <div class="col"><p class="label">Elsewhere</p><a href="https://github.com/raajuuu1998">GitHub</a><a href="mailto:raajuuu1998@gmail.com">Email</a></div>
+  <div class="base"><span class="label">© 2026 Slide2Marker</span><span class="label">Open research · code with every paper</span></div>
 </div></footer>
-<script>
-{const h=document.getElementById('hd'),b=document.getElementById('burger'),n=document.getElementById('nav');
-const s=()=>h.classList.toggle('solid',scrollY>10);addEventListener('scroll',s,{passive:true});s();
-b.addEventListener('click',()=>{const o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)});
-n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{h.classList.remove('open');b.setAttribute('aria-expanded',false)}));}
-</script>
-<script src="cloud.js?v=1797689283" defer></script>
-
+<script>(function(){var h=document.querySelector('.hd'),b=h.querySelector('.burger');b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)})})();</script>
 </body></html>
