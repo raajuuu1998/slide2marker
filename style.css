@@ -17,8 +17,8 @@ a:hover .ar{transform:translateX(3px)}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--brand);color:#fff;text-decoration:none;font-weight:600;font-size:15px;transition:background .2s,box-shadow .2s,transform .2s;white-space:nowrap}
 .btn:hover{background:var(--vio);box-shadow:0 10px 30px -12px rgba(74,47,208,.6)}
 .btn.sm{min-height:40px;padding:0 18px;font-size:14px}
-.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
-.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink);background:transparent}
+.btn.ghost{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink);background:#fff}
 .btn.wt{background:#fff;color:var(--brand)}.btn.wt:hover{background:#efeaff}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .lnk{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:var(--brand);text-decoration:none}
@@ -229,3 +229,4 @@ a:hover .ar{transform:translateX(3px)}
 .areas .tag{justify-self:start}
 .w.note{max-width:1240px}.note>*{max-width:760px}
 @media(min-width:961px){.ctai .acts{grid-column:2;margin-top:0}}
+@media(max-width:700px){.heroi{padding-bottom:120px}}
