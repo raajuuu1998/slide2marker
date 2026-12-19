@@ -161,6 +161,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc2);outline-offse
 .phero{position:relative;padding-top:clamp(130px,15vw,190px);padding-bottom:clamp(64px,8vw,110px);overflow:hidden}
 .pgrid{position:relative;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;align-items:end}
 .phero h1{font-size:clamp(40px,5.4vw,76px);max-width:16ch}
+.phero.post h1{font-size:clamp(32px,3.8vw,54px);max-width:22ch;line-height:1.08}
 .plead{font-size:clamp(18px,1.5vw,21px);color:#c9ccd4;margin:24px 0 0;max-width:40em}
 .paside{margin:0;justify-self:end;width:min(100%,300px);border-radius:16px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.08)}
 @media(max-width:860px){.pgrid{grid-template-columns:minmax(0,1fr)}.paside{display:none}}
