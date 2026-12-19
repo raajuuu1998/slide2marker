@@ -1,5 +1,6 @@
 <svg width="960" height="720" viewBox="0 0 960 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematic of a small molecule">
 <rect width="960" height="720" fill="#121316"/>
+<g transform="translate(-23 -55) scale(1.204)">
 <line x1="426" y1="391" x2="373" y2="422" stroke="rgba(255,255,255,.34)" stroke-width="1.4"/>
 <line x1="415" y1="390" x2="377" y2="411" stroke="rgba(255,255,255,.2)" stroke-width="1.2"/>
 <line x1="373" y1="422" x2="319" y2="391" stroke="rgba(255,255,255,.34)" stroke-width="1.4"/>
@@ -63,4 +64,4 @@
 <circle cx="641" cy="329" r="6" fill="#121316" stroke="rgba(255,255,255,.5)" stroke-width="1.2"/>
 <circle cx="695" cy="298" r="10" fill="#8C90E8" fill-opacity=".9"/>
 <text x="711" y="303" fill="#8E8B83" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="14">N</text>
-</svg>
+</g></svg>
