@@ -49,7 +49,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--e);outline-offset:3px
 .top nav a[aria-current=page]{color:#fff;background:rgba(255,255,255,.1)}
 .top nav .navcta{margin-left:8px;background:var(--e);color:#fff;font-weight:600}
 .top nav .navcta:hover,.top nav .navcta.on{background:color-mix(in srgb,var(--e) 85%,#000);color:#fff}
-@media(max-width:640px){.logo span{display:none}.top nav{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:20px}}
+@media(max-width:640px){.top .logo span{display:none}.top nav a{padding:8px 9px;font-size:14px}.top nav .navcta{margin-left:4px}.top nav{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:20px}}
 
 /* hero */
 .hero{background:var(--h);color:var(--hink);padding:clamp(36px,6vw,88px) max(5vw,16px) clamp(48px,7vw,104px);overflow:hidden}
