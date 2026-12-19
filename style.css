@@ -205,3 +205,4 @@ a.sw:hover{box-shadow:0 0 0 1px #d8d4ea,0 24px 50px -30px rgba(13,11,31,.4);tran
  .hp,.cp,.ptp{border-radius:24px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+.hd.open .bar,.hd.solid .bar{background:rgba(255,255,255,.95)}

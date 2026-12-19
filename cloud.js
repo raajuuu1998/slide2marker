@@ -91,7 +91,7 @@
       const tc = theme[cur]; for (let j = 0; j < 3; j++) col[j] += (tc[j] - col[j]) * Math.min(1, dt * 2);
       mx += (tmx - mx) * Math.min(1, dt * 3); my += (tmy - my) * Math.min(1, dt * 3);
       const ry = rotY + mx * 0.5, rx = rotX + my * 0.3, cy = Math.cos(ry), sy = Math.sin(ry), cx = Math.cos(rx), sx = Math.sin(rx);
-      const sc = Math.min(W * (W < 600 ? 0.4 : 0.37), H * 0.56), f = 3.2;
+      const sc = Math.min(W * (fixed != null ? 0.31 : (W < 600 ? 0.4 : 0.37)), H * (fixed != null ? 0.5 : 0.56)), f = 3.2;
       ctx.clearRect(0, 0, W, H);
       ctx.globalCompositeOperation = cv.dataset.theme === 'light' ? 'source-over' : 'lighter';
       const c = `${col[0] | 0},${col[1] | 0},${col[2] | 0}`;
