@@ -43,18 +43,18 @@
           let a = n1(x / 160 + t * 0.05, y / 160 - t * 0.03) * 0.7 + n2(x / 60, y / 60 + t * 0.04) * 0.3;
           let r, col, alpha = 1;
           if (mode === 'hero') {
-            const w = W < 700 ? Math.max(0, (v - 0.6) / 0.4) * Math.min(1, 0.3 + u) : Math.min(1, Math.max(0, (u - 0.38) / 0.45));
+            const w = W < 700 ? Math.max(0, (v - 0.6) / 0.4) * Math.min(1, 0.3 + u) : Math.min(1, Math.max(0, (u - 0.52) / 0.33));
             const s = Math.pow(Math.max(0, a - 0.22) / 0.78, 1.3) * w;
             r = s * gap * 0.46; col = mix(VIO, PINK, Math.min(1, Math.max(0, (a - 0.45) * 2.2)));
             alpha = 0.92;
           } else if (mode === 'slide') {
-            const dx = (u - 0.5) / 0.46, dy = (v - 0.52) / 0.4;
+            const dx = (x - W * 0.5) / (W * 0.45), dy = (y - H * 0.52) / Math.min(H * 0.42, W * 0.34);
             const edge = 1 - Math.sqrt(dx * dx + dy * dy) + (n2(x / 40, y / 40) - 0.5) * 0.55;
             if (edge <= 0) continue;
-            const hot = Math.exp(-(((u - 0.63) / 0.14) ** 2 + ((v - 0.42) / 0.16) ** 2));
+            const hot = Math.exp(-(((x - W * 0.6) / (W * 0.16)) ** 2 + ((y - H * 0.44) / (W * 0.14)) ** 2));
             const tissue = Math.min(1, edge * 3);
             r = gap * (0.18 + 0.3 * a) * tissue;
-            col = hot > 0.35 ? mix(EOS, PINK, hot) : mix(EOS, HAE, Math.min(1, a * 1.3));
+            const base = mix(EOS, HAE, Math.min(1, a * 1.3)); col = mix(base, PINK, Math.min(1, Math.max(0, (hot - 0.12) / 0.6)));
             alpha = 0.55 + 0.45 * Math.max(hot, a);
           } else {
             const s = Math.pow(Math.max(0, a - 0.35) / 0.65, 1.5);
