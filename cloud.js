@@ -69,7 +69,7 @@
     let cur = fixed != null ? +fixed : 0;
     const P = shapes[cur].map(p => p.slice());
     let col = theme[cur].slice();
-    let W = 0, H = 0, dpr = 1, rotY = 0.4, rotX = -0.35, mx = 0, my = 0, tmx = 0, tmy = 0, last = 0, visible = true, raf = 0, since = 0;
+    let W = 0, H = 0, dpr = 1, clock = 0, rotY = 0.35, rotX = -0.32, mx = 0, my = 0, tmx = 0, tmy = 0, last = 0, visible = true, raf = 0, since = 0;
     const labels = document.querySelectorAll('[data-cloud-label]');
     const btns = document.querySelectorAll('[data-cloud-go]');
     function size() {
@@ -91,7 +91,7 @@
       const tc = theme[cur]; for (let j = 0; j < 3; j++) col[j] += (tc[j] - col[j]) * Math.min(1, dt * 2);
       mx += (tmx - mx) * Math.min(1, dt * 3); my += (tmy - my) * Math.min(1, dt * 3);
       const ry = rotY + mx * 0.5, rx = rotX + my * 0.3, cy = Math.cos(ry), sy = Math.sin(ry), cx = Math.cos(rx), sx = Math.sin(rx);
-      const sc = Math.min(W * (W < 600 ? 0.42 : 0.4), H * 0.62), f = 3.2;
+      const sc = Math.min(W * (W < 600 ? 0.4 : 0.37), H * 0.56), f = 3.2;
       ctx.clearRect(0, 0, W, H);
       ctx.globalCompositeOperation = cv.dataset.theme === 'light' ? 'source-over' : 'lighter';
       const c = `${col[0] | 0},${col[1] | 0},${col[2] | 0}`;
@@ -99,16 +99,16 @@
         const p = P[i];
         let x = p[0] * cy + p[2] * sy, z = -p[0] * sy + p[2] * cy, y = p[1] * cx - z * sx; z = p[1] * sx + z * cx;
         const s = f / (f + z), px = W / 2 + x * sc * s, py = H / 2 + y * sc * s;
-        const a = Math.max(0.12, Math.min(1, 0.55 - z * 0.7));
+        const a = Math.max(0.18, Math.min(1, 0.72 - z * 0.8));
         ctx.fillStyle = `rgba(${c},${a.toFixed(2)})`;
-        const rr = (cv.dataset.theme === 'light' ? 1.15 : 1.05) * s * (W < 600 ? 0.9 : 1);
+        const rr = (N > 2000 ? 1.25 : 1.1) * s * (W < 600 ? 0.9 : 1);
         ctx.fillRect(px - rr, py - rr, rr * 2, rr * 2);
       }
       ctx.globalCompositeOperation = 'source-over';
     }
     function loop(ts) {
       const dt = Math.min(0.05, (ts - last) / 1000 || 0.016); last = ts;
-      rotY += dt * 0.18; since += dt;
+      clock += dt; rotY = 0.42 * Math.sin(clock * 0.28) + 0.15; rotX = -0.32 + 0.12 * Math.sin(clock * 0.19); since += dt;
       if (fixed == null && since > 6.5) setShape((cur + 1) % 3);
       draw(dt);
       raf = visible ? requestAnimationFrame(loop) : 0;
