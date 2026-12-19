@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Platform · Slide2Marker</title><meta name="description" content="The Slide2Marker platform turns routine H&amp;E slides into calibrated biomarker calls with reviewable evidence.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1797688019">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' aria-hidden='true'><rect x='1' y='1' width='26' height='26' rx='7' fill='%232a1b74'/><g fill='%23fff'><circle cx='8' cy='8' r='1.6'/><circle cx='14' cy='8' r='1.6'/><circle cx='20' cy='8' r='1.6'/><circle cx='8' cy='14' r='1.6'/><circle cx='14' cy='14' r='1.6'/><circle cx='8' cy='20' r='1.6'/></g><circle cx='19.5' cy='19.5' r='3.6' fill='%23ff5c8a'/></svg>">
+</head><body>
+<header class="hd" id="hd"><div class="w hdi">
+  <a class="logo" href="index.html" aria-label="Slide2Marker home"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="7" fill="#2a1b74"/><g fill="#fff"><circle cx="8" cy="8" r="1.6"/><circle cx="14" cy="8" r="1.6"/><circle cx="20" cy="8" r="1.6"/><circle cx="8" cy="14" r="1.6"/><circle cx="14" cy="14" r="1.6"/><circle cx="8" cy="20" r="1.6"/></g><circle cx="19.5" cy="19.5" r="3.6" fill="#ff5c8a"/></svg><span>Slide2Marker</span></a>
+  <nav class="nav" id="nav" aria-label="Main"><a href="platform.html" aria-current=page>Platform</a><a href="services.html">Services</a><a href="research.html">Research</a><a href="company.html">Company</a><a class="btn sm navcta" href="contact.html">Partner with us</a></nav>
+  <a class="btn sm hcta" href="contact.html">Partner with us</a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+</div></header>
+<main><section class="ph "><canvas class="field soft" data-seed="36" aria-hidden="true"></canvas><div class="w phi">
+  <p class="eyebrow">Platform</p><h1>One slide in, biomarker evidence out</h1><p class="lead">The Slide2Marker platform turns routine H&amp;E whole-slide images into calibrated biomarker calls, with the tissue evidence a pathologist needs to review them.</p></div></section>
+<section class="sec"><div class="w"><figure class="app" aria-label="Illustrative Slide2Marker interface with example values">
+  <div class="abar"><span class="dots"><i></i><i></i><i></i></span><span class="atitle">Slide2Marker &middot; Study workspace</span><span class="apill">Research use only</span></div>
+  <div class="abody">
+    <aside class="aside">
+      <p class="alab">Cohort</p>
+      <ul><li class="on"><b>Case 0142</b><span>Colorectal &middot; H&amp;E</span></li><li><b>Case 0143</b><span>Colorectal &middot; H&amp;E</span></li><li><b>Case 0144</b><span>Gastric &middot; H&amp;E</span></li><li><b>Case 0145</b><span>Endometrial &middot; H&amp;E</span></li></ul>
+    </aside>
+    <div class="aview"><canvas class="field slide" data-seed="11" data-mode="slide" aria-hidden="true"></canvas><span class="vtag">Attention overlay</span><span class="vscale"><i></i>1 mm</span></div>
+    <div class="apanel">
+      <p class="alab">Biomarker calls</p>
+      <div class="call"><div><b>MSI status</b><span>Likely MSI-high</span></div><div class="meter"><i style="width:84%"></i></div><em class="hi">High confidence</em></div>
+      <div class="call"><div><b>TMB</b><span>Likely high</span></div><div class="meter"><i style="width:71%"></i></div><em class="hi">Moderate confidence</em></div>
+      <div class="call ab"><div><b>BRAF V600E</b><span>No confident call</span></div><div class="meter"><i style="width:48%"></i></div><em>Abstain &middot; order molecular test</em></div>
+      <div class="evid"><p class="alab">Evidence</p><span>Top-attention regions</span><span>Immune topology</span><span>Nuclear features</span></div>
+    </div>
+  </div>
+  <figcaption>Illustrative interface. Case names and values are examples, not patient results.</figcaption>
+</figure></div></section>
+<section class="sec tint"><div class="w">
+  <div class="shead"><p class="eyebrow">Workflow</p><h2>Four steps from scan to report</h2></div>
+  <ol class="flow"><li><b>Upload</b><span>Whole-slide images in standard scanner formats.</span></li><li><b>Analyse</b><span>Tissue is tiled, encoded with a pathology foundation model and pooled by attention MIL.</span></li><li><b>Review</b><span>Calls appear with confidence and the regions behind them.</span></li><li><b>Report</b><span>Export results for your study or trial dataset.</span></li></ol>
+</div></section>
+<section class="sec" id="modules"><div class="w">
+  <div class="shead"><p class="eyebrow">Biomarker modules</p><h2>Modules for the questions that matter in oncology</h2></div>
+  <div class="mods three"><article class="mod"><p class="tag">Colorectal · Gastric · Endometrial</p><h3>MSI and mismatch repair</h3><p>Pre-screens for microsatellite instability from the H&amp;E slide, built and tested across colorectal, gastric and endometrial cancer.</p></article><article class="mod"><p class="tag">Pan-cancer</p><h3>Tumour mutational burden</h3><p>Estimates TMB status from morphology and immune context, to prioritise which cases go on to sequencing.</p></article><article class="mod"><p class="tag">In development</p><h3>HRD and driver mutations</h3><p>Explores homologous recombination deficiency and driver mutations such as BRAF, KRAS, EGFR and TP53 directly from tissue.</p></article><article class="mod"><p class="tag">Spatial descriptors</p><h3>Tissue phenotype analytics</h3><p>Measures tertiary lymphoid structures, peritumoral immune reaction, lymphocyte density and nuclear morphology as interpretable read-outs.</p></article><article class="mod"><p class="tag">Decision support</p><h3>Calibration and abstention</h3><p>Turns slide-level scores into calibrated evidence and flags cases where a confident call is not supported.</p></article><article class="mod"><p class="tag">Evaluation</p><h3>Foundation-model benchmarking</h3><p>Compares public pathology foundation models on biomarker endpoints across sites, scanners and cancer types on shared splits.</p></article></div>
+</div></section>
+<section class="sec dark"><canvas class="field soft" data-seed="5" aria-hidden="true"></canvas><div class="w rel split">
+  <div class="stxt"><p class="eyebrow">Under the hood</p><h2>Foundation models, weak supervision and explicit tissue descriptors</h2>
+  <p>Each slide is encoded with a pathology foundation model. Interaction-aware attention MIL learns from slide-level labels, and interpretable descriptors of immune topology and nuclear structure are added where they improve transfer.</p></div>
+  <div class="pills two"><article class="pill"><span class="pi"></span><h3>Built to generalise</h3><p>Models are developed and judged on cancers, hospitals and scanners they have not seen, including zero-shot cross-cancer evaluation.</p></article><article class="pill"><span class="pi"></span><h3>Evidence you can check</h3><p>Every call comes with the tissue regions and descriptors behind it, so a pathologist can review what the model relied on.</p></article><article class="pill"><span class="pi"></span><h3>Calibrated, with abstention</h3><p>Scores are calibrated, and the system says when a slide does not support a confident call and molecular testing should be ordered.</p></article><article class="pill"><span class="pi"></span><h3>Open science</h3><p>Methods are published and code is released, so results can be reproduced and extended by partners.</p></article></div>
+</div></section>
+<section class="sec"><div class="w note">
+  <p class="eyebrow">Availability</p><h2>Now open to research partners</h2>
+  <p>The platform is in development and available for research collaborations. It is for research use only and is not a medical device or a substitute for molecular testing.</p>
+  <p class="acts"><a class="btn" href="contact.html">Request access <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+</div></section></main>
+<footer class="ft"><div class="w">
+  <div class="ftop">
+    <div class="fbrand"><a class="logo" href="index.html"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="7" fill="#2a1b74"/><g fill="#fff"><circle cx="8" cy="8" r="1.6"/><circle cx="14" cy="8" r="1.6"/><circle cx="20" cy="8" r="1.6"/><circle cx="8" cy="14" r="1.6"/><circle cx="14" cy="14" r="1.6"/><circle cx="8" cy="20" r="1.6"/></g><circle cx="19.5" cy="19.5" r="3.6" fill="#ff5c8a"/></svg><span>Slide2Marker</span></a><p>Biomarker intelligence from routine H&amp;E pathology slides, for pathology labs, hospitals and life-science teams.</p><a class="btn" href="contact.html">Partner with us <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    <div class="fcols">
+      <div><h2>Offer</h2><a href="platform.html">Platform</a><a href="services.html">Services</a><a href="platform.html#modules">Biomarker modules</a></div>
+      <div><h2>Science</h2><a href="research.html">Research</a><a href="research.html#publications">Publications</a><a href="blog/why-cross-cancer-generalization-matters.html">Insights</a></div>
+      <div><h2>Company</h2><a href="company.html">About</a><a href="research.html#news">News</a><a href="contact.html">Contact</a><a href="https://github.com/raajuuu1998">GitHub</a></div>
+    </div>
+  </div>
+  <div class="fbot"><span>&copy; 2026 Slide2Marker</span><span>Research use only. Not for diagnostic use.</span><a href="mailto:raajuuu1998@gmail.com">raajuuu1998@gmail.com</a></div>
+</div></footer>
+<script>
+{const h=document.getElementById('hd'),b=document.getElementById('burger'),n=document.getElementById('nav');
+const s=()=>h.classList.toggle('solid',scrollY>8);addEventListener('scroll',s,{passive:true});s();
+b.addEventListener('click',()=>{const o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{h.classList.remove('open');b.setAttribute('aria-expanded',false)}));}
+</script>
+<script src="field.js?v=1797688019" defer></script>
+
+</body></html>

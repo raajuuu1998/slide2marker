@@ -1,85 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Research · Slide2Marker</title>
-<meta name="description" content="Slide2Marker research: biomarker prediction from H&amp;E, pathology foundation models, weakly supervised learning, spatial tissue phenotypes and generalisation.">
-<meta property="og:title" content="Research · Slide2Marker">
-<meta property="og:description" content="Slide2Marker research: biomarker prediction from H&amp;E, pathology foundation models, weakly supervised learning, spatial tissue phenotypes and generalisation.">
-<meta name="theme-color" content="#0a0b0f">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612191201">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230a0b0f'/%3E%3Ccircle cx='9' cy='10' r='3.6' fill='%23f2a7c0'/%3E%3Ccircle cx='15.8' cy='15' r='2.6' fill='%23e0457b'/%3E%3C/svg%3E">
-</head>
-<body>
-<header class="top">
-  <div class="bar">
-    <a class="logo" href="index.html" aria-label="Slide2Marker home"><svg class="mark" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x=".5" y=".5" width="23" height="23" rx="6" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="9" cy="10" r="3.6" fill="#f2a7c0"/><circle cx="15.8" cy="15" r="2.6" fill="#e0457b"/></svg><span>Slide2Marker</span></a>
-    <button class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
-    <nav aria-label="Main"><a href="research.html" aria-current="page">Research</a><a href="projects.html">Projects</a><a href="publications.html">Publications</a><a class="navbtn" href="contact.html">Contact</a></nav>
-  </div>
-</header>
-<main>
-<section class="phero dark">
-  <div class="wrap pgrid">
-    <div class="rv"><p class="over">Research</p><h1>What a routine slide can tell us</h1><p class="plead">Slide2Marker studies how much molecular information can be recovered from H&amp;E whole-slide images, and under what conditions those predictions can be trusted.</p></div>
-    
-  </div>
-</section>
-<section class="sec"><div class="wrap features"><article class="feature solo">
-  <div class="ftext rv"><h2>Biomarker prediction from H&amp;E</h2><p>Inferring microsatellite instability, tumour mutational burden, homologous recombination deficiency and driver mutations directly from whole-slide images, as a pre-screen that can prioritise confirmatory molecular testing.</p><p class="mono tags">MSI · TMB · HRD · BRAF · KRAS · EGFR · TP53</p></div>
-</article><article class="feature solo flip">
-  <div class="ftext rv"><h2>Pathology foundation models</h2><p>Benchmarking and adapting self-supervised tissue encoders, and measuring what their representations encode beyond the obvious, such as histological grade, and where they fail to transfer.</p><p class="mono tags">Benchmarks · Representation analysis · Small cohorts</p></div>
-</article><article class="feature solo">
-  <div class="ftext rv"><h2>Weakly supervised learning</h2><p>Multiple instance learning from slide-level labels, including interaction-aware aggregators for rare joint phenotypes and gradient-reversal training that separates the target signal from confounders.</p><p class="mono tags">Attention MIL · Gradient reversal · Rare phenotypes</p></div>
-</article><article class="feature solo flip">
-  <div class="ftext rv"><h2>Spatial tissue phenotypes</h2><p>Explicit, interpretable descriptors of tissue organisation, including tertiary lymphoid structures, peritumoral immune reaction, lymphocyte density and nuclear morphology, used alongside learned features.</p><p class="mono tags">Immune topology · Nuclear patterns · Interpretability</p></div>
-</article></div></section>
-<section class="sec dark">
-  <div class="wrap gen rv"><p class="over">Across every area</p><h2>Generalisation and calibration</h2><p class="lede">Every model is judged on data it has not seen: leave-one-organ-out and zero-shot cross-cancer evaluation, cross-site testing and calibrated uncertainty, so that a prediction carries a usable measure of confidence.</p><p class="mono tags">Cross-cancer · Cross-site · Calibration</p></div>
-</section>
-<section class="sec mist" id="pipeline">
-  <div class="wrap">
-    <div class="shead rv"><p class="over">Pipeline</p><h2>A typical study, end to end</h2></div>
-    <ol class="steps light rv">
-      <li><b>Tile</b><span>Tissue detection, patching and stain normalisation.</span></li>
-      <li><b>Encode</b><span>Foundation-model features for every patch.</span></li>
-      <li><b>Describe</b><span>Immune topology and nuclear descriptors.</span></li>
-      <li><b>Aggregate</b><span>Attention MIL to a slide-level prediction.</span></li>
-      <li><b>Stress-test</b><span>Held-out cancers, sites and scanners, with calibration.</span></li>
-    </ol>
-  </div>
-</section>
-<section class="sec">
-  <div class="wrap">
-    <div class="shead rv"><p class="over">Glossary</p><h2>Terms used on this site</h2></div>
-    <dl class="gloss"><div class="rv"><dt>H&amp;E</dt><dd>Haematoxylin and eosin, the routine stain on almost every biopsy. Nuclei appear purple, cytoplasm and stroma pink.</dd></div><div class="rv"><dt>Whole-slide image</dt><dd>A gigapixel scan of a glass slide, split into thousands of tiles for analysis.</dd></div><div class="rv"><dt>MSI / MSI-H</dt><dd>Microsatellite instability. High-MSI tumours often respond to immune checkpoint therapy.</dd></div><div class="rv"><dt>TMB</dt><dd>Tumour mutational burden, the number of mutations a tumour carries.</dd></div><div class="rv"><dt>HRD</dt><dd>Homologous recombination deficiency, associated with sensitivity to PARP inhibitors.</dd></div><div class="rv"><dt>MIL</dt><dd>Multiple instance learning: training on a slide-level label when it is unknown which tiles carry the signal.</dd></div><div class="rv"><dt>Foundation model</dt><dd>A large encoder pretrained on millions of tissue tiles and reused across tasks.</dd></div><div class="rv"><dt>Zero-shot cross-cancer</dt><dd>Evaluating on a cancer type with no labelled examples used in training.</dd></div></dl>
-  </div>
-</section>
-</main>
-<footer class="foot">
-  <div class="wrap">
-    <div class="fcta">
-      <p class="fbig">Slide2Marker</p>
-      <p>Computational pathology research on reading molecular biomarkers from routine H&amp;E whole-slide images.</p>
-    </div>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research · Slide2Marker</title><meta name="description" content="Research areas, programmes and publications from Slide2Marker.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1797688019">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' aria-hidden='true'><rect x='1' y='1' width='26' height='26' rx='7' fill='%232a1b74'/><g fill='%23fff'><circle cx='8' cy='8' r='1.6'/><circle cx='14' cy='8' r='1.6'/><circle cx='20' cy='8' r='1.6'/><circle cx='8' cy='14' r='1.6'/><circle cx='14' cy='14' r='1.6'/><circle cx='8' cy='20' r='1.6'/></g><circle cx='19.5' cy='19.5' r='3.6' fill='%23ff5c8a'/></svg>">
+</head><body>
+<header class="hd" id="hd"><div class="w hdi">
+  <a class="logo" href="index.html" aria-label="Slide2Marker home"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="7" fill="#2a1b74"/><g fill="#fff"><circle cx="8" cy="8" r="1.6"/><circle cx="14" cy="8" r="1.6"/><circle cx="20" cy="8" r="1.6"/><circle cx="8" cy="14" r="1.6"/><circle cx="14" cy="14" r="1.6"/><circle cx="8" cy="20" r="1.6"/></g><circle cx="19.5" cy="19.5" r="3.6" fill="#ff5c8a"/></svg><span>Slide2Marker</span></a>
+  <nav class="nav" id="nav" aria-label="Main"><a href="platform.html">Platform</a><a href="services.html">Services</a><a href="research.html" aria-current=page>Research</a><a href="company.html">Company</a><a class="btn sm navcta" href="contact.html">Partner with us</a></nav>
+  <a class="btn sm hcta" href="contact.html">Partner with us</a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+</div></header>
+<main><section class="ph "><canvas class="field soft" data-seed="29" aria-hidden="true"></canvas><div class="w phi">
+  <p class="eyebrow">Research</p><h1>The science behind every call</h1><p class="lead">Slide2Marker studies how much molecular information a routine H&amp;E slide holds, and when a prediction is reliable enough to act on.</p></div></section>
+<section class="sec"><div class="w">
+  <div class="shead"><p class="eyebrow">Research areas</p><h2>Five connected questions</h2></div>
+  <div class="areas"><article><h3>Biomarker prediction from H&amp;E</h3><p>Inferring microsatellite instability, tumour mutational burden, homologous recombination deficiency and driver mutations directly from whole-slide images, as a pre-screen that can prioritise confirmatory molecular testing.</p><p class="tag">MSI · TMB · HRD · BRAF · KRAS · EGFR · TP53</p></article><article><h3>Pathology foundation models</h3><p>Benchmarking and adapting self-supervised tissue encoders, and measuring what their representations encode beyond the obvious, such as histological grade, and where they fail to transfer.</p><p class="tag">Benchmarks · Representation analysis · Small cohorts</p></article><article><h3>Weakly supervised learning</h3><p>Multiple instance learning from slide-level labels, including interaction-aware aggregators for rare joint phenotypes and gradient-reversal training that separates the target signal from confounders.</p><p class="tag">Attention MIL · Gradient reversal · Rare phenotypes</p></article><article><h3>Spatial tissue phenotypes</h3><p>Explicit, interpretable descriptors of tissue organisation, including tertiary lymphoid structures, peritumoral immune reaction, lymphocyte density and nuclear morphology, used alongside learned features.</p><p class="tag">Immune topology · Nuclear patterns · Interpretability</p></article><article><h3>Generalisation and calibration</h3><p>Every model is judged on data it has not seen: leave-one-organ-out and zero-shot cross-cancer evaluation, cross-site testing and calibrated uncertainty, so that a prediction carries a usable measure of confidence.</p><p class="tag">Cross-cancer · Cross-site · Calibration</p></article></div>
+</div></section>
+<section class="sec tint" id="projects"><div class="w">
+  <div class="shead"><p class="eyebrow">Programmes</p><h2>Current and planned work</h2></div>
+  <div class="mods"><article class="mod"><p class="tag on">Ongoing</p><h3>Project TARAA</h3><p>Tissue-Aware Representation Adaptation Across Cancers. Learning biologically grounded tissue representations that carry biomarker signal from one cancer type to another without target-cancer labels.</p><p class="q">What makes a tissue representation transfer across organs?</p></article><article class="mod"><p class="tag on">Ongoing</p><h3>Rare joint molecular phenotypes</h3><p>Predicting combinations of molecular states that are individually common but jointly rare, in colorectal cancer and lung adenocarcinoma, with interaction-aware MIL.</p><p class="q">Can a model learn a phenotype that only a small fraction of patients carry?</p></article><article class="mod"><p class="tag">Planned</p><h3>Calibrated biomarker calls</h3><p>Turning slide-level scores into calibrated evidence, with explicit abstention when the slide does not support a confident call and molecular testing should be ordered.</p><p class="q">When is an H&amp;E-based biomarker call safe to act on?</p></article><article class="mod"><p class="tag">Planned</p><h3>Open foundation-model benchmark</h3><p>A reproducible comparison of public pathology foundation models on biomarker endpoints across sites, scanners and cancer types, with shared splits.</p><p class="q">Which encoders hold up outside their training distribution, and why?</p></article></div>
+</div></section>
+<section class="sec" id="publications"><div class="w">
+  <div class="shead row"><div><p class="eyebrow">Publications</p><h2>Papers and preprints</h2></div><p class="side">Code is released with every paper.</p></div>
+  <div class="pubs"><article class="pub"><p class="venue">NeurIPS 2026 Workshop on Cancer Pathology Foundation Models (ASCI)</p><h3>State-Aware Interaction MIL for Rare Joint Molecular Phenotype Prediction in Colorectal Cancer and Lung Adenocarcinoma</h3><p class="auth">Dasari Naga Raju, Tripti Bameta</p><p class="plinks"><a href="https://arxiv.org/abs/2610.06991">Paper <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="https://github.com/raajuuu1998/StateAwareMIL">Code <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></article><article class="pub"><p class="venue">Preprint, arXiv 2026</p><h3>TIRA: Tumor Immune Representation Adaptation for Zero-Shot Cross-Cancer MSI and TMB Prediction</h3><p class="auth">Dasari Naga Raju</p><p class="plinks"><a href="https://arxiv.org/abs/2610.09441">Paper <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="https://github.com/raajuuu1998/TIRA">Code <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></article><article class="pub"><p class="venue">ECCV 2026 Workshop on Medical Foundation Models and Benchmarks (MedFMB)</p><h3>Conserved Immune Topology Improves Pathology Foundation Model Generalization for Cross-Cancer MSI-H Prediction</h3><p class="auth">Dasari Naga Raju</p><p class="plinks"><a href="https://arxiv.org/abs/2609.05182">Paper <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="https://github.com/raajuuu1998/cit_msih">Code <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="posters/ECCV2026_MEDFMB.pdf">Poster <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></article><article class="pub"><p class="venue">MICCAI 2026 COMPAYL Workshop, poster</p><h3>What Do Pathology Foundation Models Learn Beyond Gleason Grade in Prostate Cancer?</h3><p class="auth">Dasari Naga Raju</p><p class="plinks"><a href="https://papers.miccai.org/miccai-2026-sat/paper/COMPAYL_032.pdf">Paper <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="https://github.com/raajuuu1998/gd_mil">Code <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="posters/MICCAI2026_COMPAYL.pdf">Poster <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></article><article class="pub"><p class="venue">MICCAI 2026 BrainWorks Workshop</p><h3>DeepNucleiNet: Encoding Spatial Nuclear Patterns for Data-Efficient Necrosis Detection in Computational Neuropathology</h3><p class="auth">Dasari Naga Raju, T K Srikanth, Shilpa Rao, Ramesh Kestur, Mahadevan A</p><p class="plinks"><a href="https://papers.miccai.org/miccai-2026-sat/paper/BrainWorks_033.pdf">Paper <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="https://github.com/raajuuu1998/DeepNucleiNet">Code <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="posters/MICCAI2026_BrainWorks.pdf">Poster <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></article></div>
+</div></section>
+<section class="sec tint" id="news"><div class="w news2">
+  <div><p class="eyebrow">News</p><h2>News and insights</h2><a class="lnk" href="blog/why-cross-cancer-generalization-matters.html">Read: Why cross-cancer generalisation matters <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  <ul class="news"><li><time>Oct 2026</time><span>Paper on rare joint molecular phenotypes accepted at the NeurIPS 2026 Workshop on Cancer Pathology Foundation Models.</span></li><li><time>Oct 2026</time><span>TIRA preprint on zero-shot cross-cancer MSI and TMB prediction released on arXiv.</span></li><li><time>Sep 2026</time><span>Prostate cancer foundation model paper accepted as a poster at MICCAI 2026 COMPAYL.</span></li><li><time>Jul 2026</time><span>Cross-cancer MSI-H paper accepted at the ECCV 2026 MedFMB workshop.</span></li><li><time>Jul 2026</time><span>DeepNucleiNet accepted at the MICCAI 2026 BrainWorks workshop.</span></li></ul>
+</div></section></main>
+<footer class="ft"><div class="w">
+  <div class="ftop">
+    <div class="fbrand"><a class="logo" href="index.html"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="7" fill="#2a1b74"/><g fill="#fff"><circle cx="8" cy="8" r="1.6"/><circle cx="14" cy="8" r="1.6"/><circle cx="20" cy="8" r="1.6"/><circle cx="8" cy="14" r="1.6"/><circle cx="14" cy="14" r="1.6"/><circle cx="8" cy="20" r="1.6"/></g><circle cx="19.5" cy="19.5" r="3.6" fill="#ff5c8a"/></svg><span>Slide2Marker</span></a><p>Biomarker intelligence from routine H&amp;E pathology slides, for pathology labs, hospitals and life-science teams.</p><a class="btn" href="contact.html">Partner with us <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
     <div class="fcols">
-      <div><h2>Research</h2><a href="research.html">Research areas</a><a href="research.html#pipeline">Pipeline</a><a href="projects.html">Projects</a></div>
-      <div><h2>Output</h2><a href="publications.html">Publications</a><a href="publications.html#news">News</a><a href="blog/why-cross-cancer-generalization-matters.html">Writing</a></div>
-      <div><h2>Contact</h2><a href="mailto:raajuuu1998@gmail.com">raajuuu1998@gmail.com</a><a href="https://github.com/raajuuu1998">GitHub</a></div>
+      <div><h2>Offer</h2><a href="platform.html">Platform</a><a href="services.html">Services</a><a href="platform.html#modules">Biomarker modules</a></div>
+      <div><h2>Science</h2><a href="research.html">Research</a><a href="research.html#publications">Publications</a><a href="blog/why-cross-cancer-generalization-matters.html">Insights</a></div>
+      <div><h2>Company</h2><a href="company.html">About</a><a href="research.html#news">News</a><a href="contact.html">Contact</a><a href="https://github.com/raajuuu1998">GitHub</a></div>
     </div>
-    <div class="fine"><span>© 2026 Slide2Marker</span><span>Computational pathology research</span></div>
   </div>
-</footer>
+  <div class="fbot"><span>&copy; 2026 Slide2Marker</span><span>Research use only. Not for diagnostic use.</span><a href="mailto:raajuuu1998@gmail.com">raajuuu1998@gmail.com</a></div>
+</div></footer>
 <script>
-{const h=document.querySelector('.top');const s=()=>h.classList.toggle('solid',scrollY>24);s();addEventListener('scroll',s,{passive:true});
-const b=document.querySelector('.burger');if(b)b.addEventListener('click',()=>{const o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)});
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){document.documentElement.classList.add('rv-on');
-const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}},{rootMargin:'0px 0px -8% 0px'});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));setTimeout(()=>document.querySelectorAll('.rv').forEach(el=>el.classList.add('in')),2500)}}
+{const h=document.getElementById('hd'),b=document.getElementById('burger'),n=document.getElementById('nav');
+const s=()=>h.classList.toggle('solid',scrollY>8);addEventListener('scroll',s,{passive:true});s();
+b.addEventListener('click',()=>{const o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{h.classList.remove('open');b.setAttribute('aria-expanded',false)}));}
 </script>
-</body>
-</html>
+<script src="field.js?v=1797688019" defer></script>
+
+</body></html>
